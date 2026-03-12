@@ -1,0 +1,3 @@
+hi my name is moksha 
+i am studying btech in amity 
+appending the content already in the file
